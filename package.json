@@ -136,7 +136,8 @@
     "examples": "node ./examples/server.js",
     "lint": "eslint lib/**/*.js",
     "fix": "eslint --fix lib/**/*.js",
-    "prepare": "husky"
+    "prepare": "husky",
+    "test:characterization": "vitest run --project unit tests/unit/characterization --coverage.enabled --coverage.provider=v8 --coverage.include=lib/core/Axios.js --coverage.reporter=text --coverage.reporter=html"
   },
   "dependencies": {
     "follow-redirects": "^1.16.2",
@@ -158,6 +159,7 @@
     "@rollup/plugin-terser": "^1.0.2",
     "@vitest/browser": "^5.0.5",
     "@vitest/browser-playwright": "^5.0.5",
+    "@vitest/coverage-v8": "^5.1.0",
     "abortcontroller-polyfill": "^1.7.8",
     "acorn": "^8.19.0",
     "body-parser": "^2.4.0",
